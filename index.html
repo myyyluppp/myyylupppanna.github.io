@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Our Love Story - Mothsary Special 💕</title>
+  </head>
+  <body>
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" id="floating-hearts"></div>
+
+    <!-- Main Content -->
+    <div class="main-wrapper">
+      <div class="love-card">
+        <div class="anniversary-badge">✨ Special Monthsary Edition ✨</div>
+
+        <h1 class="main-heading">Happy 1 Monthsary<br />My Love! 💕</h1>
+
+        <p class="subtitle">Aku sayang kamu 😘</p>
+
+        <!-- Love Counter -->
+        <div class="love-counter">
+          <div class="counter-item">
+            <span class="counter-number" id="months" data-target="0">0</span>
+            <div class="counter-label">Months</div>
+          </div>
+          <div class="counter-item">
+            <span class="counter-number" id="days" data-target="0">0</span>
+            <div class="counter-label">Days</div>
+          </div>
+          <div class="counter-item">
+            <span class="counter-number" data-target="∞">∞</span>
+            <div class="counter-label">Love</div>
+          </div>
+        </div>
+
+        <!-- Typewriter Effect -->
+        <div class="typewriter-container">
+          <div class="typewriter-text" id="typewriter"></div>
+        </div>
+
+        <!-- Photo Memories -->
+        <div class="photo-memories">
+          <div class="memory-photo"><img src="foto/foto5.jpg" alt="" /></div>
+          <div class="memory-photo"><img src="foto/foto8.jpg" alt="" /></div>
+          <div class="memory-photo"><img src="foto/foto9.jpg" alt="" /></div>
+        </div>
+
+        <!-- Surprise Button -->
+        <button class="surprise-button" onclick="showSurprise()">💖 Open My Heart 💖</button>
+
+        <!-- QR Code Section -->
+        <!-- <div class="qr-section">
+          <div class="qr-container">
+            <div class="qr-code-display">💌</div>
+            <div class="qr-message">"Scan untuk membaca kode cintaku untukmu"</div> 
+          </div>
+        </div> -->
+      </div>
+    </div>
+
+    <!-- Surprise Modal -->
+    <div class="surprise-modal" id="surpriseModal">
+      <div class="modal-content">
+        <div class="modal-heart">💖</div>
+        <h2 class="modal-title">My Dearest Love</h2>
+        <p class="modal-message">
+          Semoga cintamu padaku tak pernah berakhir
+          <br /><br />
+          karena aku juga selalu punya alasan untuk mencintaimu setiap hari. 💕
+          <br /><br />
+          <!-- <strong style="color: #ff5c8a"> while(true) { loveyou(); } 💕 </strong> -->
+        </p>
+        <button class="close-modal" onclick="closeSurprise()">Close with Love 💕</button>
+      </div>
+    </div>
+
+    <!-- Music Player -->
+    <div class="music-player" onclick="toggleMusic()">
+      <button class="play-btn" id="playBtn">🎵</button>
+      <span id="musicStatus">Play Music</span>
+    </div>
+
+    <!-- Hidden audio element -->
+    <audio id="bgMusic" loop>
+      <source src="music/musik.mp3" type="audio/mpeg" />
+    </audio>
+    <script src="script.js"></script>
+  </body>
+</html>
